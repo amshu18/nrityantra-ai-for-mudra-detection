@@ -1,16 +1,43 @@
-# React + Vite
+# Nrityanta AI 🎭
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Nrityanta AI** is a real-time Classical Indian Dance Hand Gesture (*Bharatanatyam Mudra*) classification platform. It leverages **MediaPipe Hands** for 3D landmark extraction and a **Random Forest Classifier** to accurately evaluate single-hand gestures in real time.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌟 Key Features
 
-## React Compiler
+- **Real-Time Webcam Evaluation:** Live hand gesture classification operating at ~6 FPS.
+- **Image File Analyzer:** Instant analysis and prediction from uploaded high-resolution images.
+- **Normalized Landmark Extraction:** Extracts 63 3D coordinates from 21 MediaPipe hand keypoints for robust spatial recognition.
+- **Interactive UI:** Glassmorphic navigation, real-time performance metrics, and dynamic status banners (*e.g., "No Hand Detected"*).
+- **Mudra Library:** Includes definitions and traditional rules for classical *Bharatanatyam Asamyuta Hastas* (*Pataka, Tripataka, Ardhapataka, Katakamukha, Alapadma*, etc.).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### **Frontend**
+- **Framework:** React + Vite
+- **Icons:** Lucide Icons
+- **Rendering:** HTML5 Canvas API
+
+### **Backend**
+- **Framework:** Flask + Flask-CORS
+- **Computer Vision & ML:** OpenCV, MediaPipe Hands, Scikit-Learn
+- **Data & Model Utilities:** Joblib, Pandas, NumPy
+
+---
+
+## 📁 Repository Structure
+
+```text
+nrityanta-ai/
+├── backend/
+│   ├── app.py                 # Flask server & inference endpoints
+│   ├── requirements.txt       # Python dependencies
+│   └── mudra_model.pkl        # Trained Random Forest model (local execution)
+├── frontend/
+│   ├── src/                   # React source code & components
+│   ├── package.json           # Frontend dependencies
+│   └── vite.config.js         # Vite configuration
+└── README.md                  # Project documentation
