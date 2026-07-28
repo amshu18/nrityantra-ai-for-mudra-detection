@@ -1,0 +1,9 @@
+Terminal 1 (Backend):
+
+cd C:\Users\asus\nrityanta-ai\backend
+python app.py
+
+Terminal 2 (Frontend):
+
+cd C:\Users\asus\nrityanta-ai\frontend
+npm run dev

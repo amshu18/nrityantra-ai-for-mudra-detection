@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Large Model & Dataset Files
+dataset_landmarks.csv
+mudra_model.pkl
+
+# Build & Environment Outputs
+.env
+dist/
+build/
+.vscode/
+.idea/
